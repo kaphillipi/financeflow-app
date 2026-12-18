@@ -5,6 +5,10 @@ Versão 1.0 publicada como **site/PWA**. O mesmo código gera os apps de iOS e A
 
 Um produto **KODRYX TECH**, desenvolvido por Karina Phillipi.
 
+🔗 **No ar:** https://financeflow-app-production-8ce60925.up.railway.app
+
+> Versão anterior (v1, Node + MySQL + JS puro): [kaphillipi/Financeflow](https://github.com/kaphillipi/Financeflow)
+
 ---
 
 ## Funcionalidades (v1.0)
