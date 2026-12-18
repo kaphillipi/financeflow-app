@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Segredos — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Banco local de desenvolvimento (PGlite)
+.data/
+
+# Builds
+dist/
+web-build/
+.expo/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Sistema
+.DS_Store
+Thumbs.db
+npm-debug.*

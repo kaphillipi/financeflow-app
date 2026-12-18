@@ -1,0 +1,19 @@
+{
+  "name": "financeflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FinanceFlow — controle financeiro pessoal (API + app web/PWA). KODRYX TECH.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "install:all": "npm ci --prefix api && npm ci --prefix app",
+    "dev:api": "npm run dev --prefix api",
+    "dev:app": "npm run web --prefix app",
+    "test": "npm test --prefix api",
+    "typecheck": "npm run typecheck --prefix api && npm run typecheck --prefix app",
+    "build": "npm run build:web --prefix app",
+    "start": "npm start --prefix api"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
